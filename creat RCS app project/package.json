@@ -1,0 +1,13 @@
+</> JSON
+
+{
+    "name": "rcs-banking app",
+    "version": "2.0.0",
+    "main": "server.js",
+    "sripts": {
+        "start": "node server.js"
+    },
+    "dependencies": {
+        "express" : "^4.18.2"
+    }
+}
